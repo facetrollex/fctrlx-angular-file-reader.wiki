@@ -1,5 +1,10 @@
 ## FileReaderPromiseLikeService
+### Available methods:
+- toBase64(file: File);
+- toText(file: File);
+- toArrBuf(file: File);
 
+### Usage
 ```
 import { FileReaderPromiseLikeService } from 'fctrlx-angular-file-reader';
 ...
