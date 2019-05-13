@@ -12,7 +12,9 @@ import { FctrlxAngularFileReader } from 'fctrlx-angular-file-reader';
 ```
 
 use one of the availabe directive in a template like:
-`<input fileToText type="file" [(files)]="fileModelText" (filesChange)="onTextChanges($event)">`
+```
+<input fileToText type="file" [(files)]="fileModelText" (filesChange)="onTextChanges($event)">
+```
 
 ## Available Directives
 - `fileToBase64`
@@ -23,7 +25,10 @@ use one of the availabe directive in a template like:
 - `files` - your model that will be converted.
 - `type` - directives working only with type=file.
 - `multiple` - if you input is multiple - you will get in response array of files, in other case it will be an object.
-- `filesChange` - Event that calling when you select a file(s), example: `<input fileToText type="file" [(files)]="fileModelText" (filesChange)="onTextChanges($event)">`
+- `filesChange` - Event that calling when you select a file(s), example: 
+```
+<input fileToText type="file" [(files)]="fileModelText" (filesChange)="onTextChanges($event)">
+```
 
 # Response
 _Value that accepted to [(files)])_
