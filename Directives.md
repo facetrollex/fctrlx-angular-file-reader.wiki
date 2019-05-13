@@ -1,4 +1,4 @@
-#Usage
+## Usage
 ```
 import { FctrlxAngularFileReader } from 'fctrlx-angular-file-reader';
 
