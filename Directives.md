@@ -1,3 +1,19 @@
+#Usage
+```
+import { FctrlxAngularFileReader } from 'fctrlx-angular-file-reader';
+
+@NgModule({
+  ...
+  imports: [
+    ...,
+    FctrlxAngularFileReader,
+  ]
+})
+```
+
+use one of the availabe directive in a template like:
+`<input fileToText type="file" [(files)]="fileModelText" (filesChange)="onTextChanges($event)">`
+
 ## Available Directives
 - `fileToBase64`
 - `fileToArrBuf`
@@ -10,14 +26,14 @@
 - `filesChange` - Event that calling when you select a file(s), example: `<input fileToText type="file" [(files)]="fileModelText" (filesChange)="onTextChanges($event)">`
 
 # Response
-(_data accepted to [(files)])_)
+_Value that accepted to [(files)])_
 ```
 {
    name: string;//file name
    size: number;//file size 
    type: string;//file type
-   base64?: string;// base64 data
-   text?: string;// text data
-   arrBuf?: any;// array buffer data
+   base64?: string;//base64 data
+   text?: string;//text data
+   arrBuf?: any;//array buffer data
  }
  ```
