@@ -9,6 +9,7 @@ import { FctrlxAngularFileReader } from 'fctrlx-angular-file-reader';
     FctrlxAngularFileReader,
   ]
 })
+export class AppModule { }
 ```
 
 use one of the availabe directive in a template like:
