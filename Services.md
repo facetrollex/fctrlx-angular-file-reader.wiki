@@ -20,3 +20,26 @@ convertFile($event) {
   }
 }
 ```
+
+## FileReaderObservableLikeService
+### Available methods:
+- toBase64(file: File);
+- toText(file: File);
+- toArrBuf(file: File);
+
+### Usage
+```
+import { FileReaderObservableLikeService } from 'fctrlx-angular-file-reader';
+...
+ constructor(private obsLikeService: FileReaderObservableLikeService) {}
+...
+
+convertFile($event) {
+  const file = $event.target.files[0] ? $event.target.files[0] : false;
+  if(file) {
+    this.obsLikeService.toBase64(file).then((result) => {
+      console.log('toBase64Promise', result);
+    });
+  }
+}
+```
