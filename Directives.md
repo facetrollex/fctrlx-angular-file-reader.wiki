@@ -9,7 +9,8 @@
 - `multiple` - if you input is multiple - you will get in response array of files, in other case it will be an object.
 - `filesChange` - Event that calling when you select a file(s), example: `<input fileToText type="file" [(files)]="fileModelText" (filesChange)="onTextChanges($event)">`
 
-# Response (_data accepted to [(files)])_)
+# Response
+(_data accepted to [(files)])_)
 ```
 {
    name: string;//file name
