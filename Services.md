@@ -37,7 +37,7 @@ import { FileReaderObservableLikeService } from 'fctrlx-angular-file-reader';
 convertFile($event) {
   const file = $event.target.files[0] ? $event.target.files[0] : false;
   if(file) {
-    this.obsLikeService.toBase64(file).then((result) => {
+    this.obsLikeService.toBase64(file).subscribe((result) => {
       console.log('toBase64Promise', result);
     });
   }
