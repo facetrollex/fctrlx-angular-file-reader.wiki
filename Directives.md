@@ -26,9 +26,11 @@ use one of the availabe directive in a template like:
 - `files` - your model that will be converted.
 - `type` - directives working only with type=file.
 - `multiple` - if you input is multiple - you will get in response array of files, in other case it will be an object.
+- `onError` - Handle Error event.
+- `onProgress` - You can track parsing progress by this event (return %done).
 - `filesChange` - Event that calling when you select a file(s), example: 
 ```
-<input fileToText type="file" [(files)]="fileModelText" (filesChange)="onTextChanges($event)">
+<input fileToText type="file" [(files)]="fileModelText" (filesChange)="onTextChanges($event)" (onError)="handleError($event)" (onProgress)="handleProgress($event)">
 ```
 
 # Response
