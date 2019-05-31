@@ -27,6 +27,7 @@ use one of the availabe directive in a template like:
 - `type` - directives working only with type=file.
 - `multiple` - if you input is multiple - you will get in response array of files, in other case it will be an object.
 - `onError` - Handle Error event.
+- `onAbort` - This event is triggered each time the reading operation is aborted
 - `onProgress` - You can track parsing progress by this event (return %done).
 - `filesChange` - Event that calling when you select a file(s), example: 
 ```
